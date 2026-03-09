@@ -22,6 +22,7 @@ def view():
 def login():
     return HTMLResponse("<html><body>INSIDE LOGIN API..</body></html>")
 
+
 # UPDATE API
 @app.put("/updateprofile")
 def update_profile():

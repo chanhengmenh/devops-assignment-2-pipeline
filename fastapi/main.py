@@ -31,3 +31,8 @@ def update_profile():
 @app.delete("/del")
 def delete():
     return HTMLResponse("<html><body>INSIDE DELETE API..</body></html>")
+
+# NEW VIEW API
+@app.get("/new_view")
+def new_view():
+    return HTMLResponse("<html><body>INSIDE NEW VIEW API..</body></html>")

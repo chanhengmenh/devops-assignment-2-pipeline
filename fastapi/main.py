@@ -33,6 +33,7 @@ def update_profile():
 def delete():
     return HTMLResponse("<html><body>INSIDE DELETE API..</body></html>")
 
+
 # NEW VIEW API
 @app.get("/new_view")
 def new_view():

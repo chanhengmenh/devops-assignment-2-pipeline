@@ -38,3 +38,9 @@ def delete():
 @app.get("/new_view")
 def new_view():
     return HTMLResponse("<html><body>INSIDE NEW VIEW API..</body></html>")
+
+
+# NEW POST API
+@app.post("/new_post")
+def new_post():
+    return HTMLResponse("<html><body>INSIDE NEW POST API..</body></html>")
